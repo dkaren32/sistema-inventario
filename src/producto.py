@@ -14,7 +14,7 @@ class Producto:
         print("-" * 35)
         print(f"Codigo:     {self.codigo}")
         print(f"Nombre:     {self.nombre}")
-        print("Precio: $0.00")
+        print(f"Precio:     ${self.precio:.2f}")
         print(f"Existencia: {self.existencia} unidades")
         print("-" * 35)
 

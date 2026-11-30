@@ -1,0 +1,26 @@
+name: Build - Verificacion Sistema de Inventario
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar codigo del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar entorno Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Verificar sintaxis y compilar bytecode
+        run: python -m py_compile src/producto.py
+
+      - name: Ejecutar prueba de construccion del modulo
+        run: python src/producto.py

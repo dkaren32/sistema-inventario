@@ -10,7 +10,7 @@ class Producto:
     # Metodo que muestra la informacion del producto en pantalla.
     def mostrar_informacion(self) -> None:
         print("-" * 35)
-        print(" DATOS DEL PRODUCTO")
+        print("Productos Disponibles")
         print("-" * 35)
         print(f"Codigo:     {self.codigo}")
         print(f"Nombre:     {self.nombre}")
